@@ -3,7 +3,7 @@
 
 package:
   name: r-mcr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 29fbf13990fe5eb7edc5ab9c61c37c0824c87b708ab5e655f417bf8af4b2773d
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
